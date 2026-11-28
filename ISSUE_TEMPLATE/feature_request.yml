@@ -48,4 +48,4 @@ body:
     id: compatibility
     attributes:
       label: Compatibility / safety considerations
-      description: Mention any impact on Protocol 2, existing hardware, pin assignments, flight behavior, power, or safety if relevant.
+      description: Mention any impact on ESPFlight Protocol (EFP), existing hardware, pin assignments, flight behavior, power, or safety if relevant.
