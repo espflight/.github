@@ -2,7 +2,7 @@
 
 Thank you for your interest in ESPFlight.
 
-ESPFlight is an open platform for learning, building, experimenting with, and developing ESP-based drones. Contributions that improve the open Firmware, Hardware Reference, documentation, testing, safety, or developer experience are welcome.
+ESPFlight is an open-source platform for learning, building, and developing drones. Contributions that improve the open Firmware, Hardware Reference, documentation, testing, safety, or developer experience are welcome.
 
 ## Where to contribute
 
@@ -21,15 +21,15 @@ Please:
 
 1. Check the relevant documentation and existing issues.
 2. Confirm which ESPFlight version you are using.
-3. Reproduce the problem using the validated platform baseline where practical.
+3. Reproduce the problem using the documented platform baseline when the required official artifacts are available and the test can be conducted safely.
 4. Remove passwords, Wi-Fi credentials, signing keys, private network information, and other secrets from logs or screenshots.
 
-For ESPFlight v1.0, the validated baseline is:
+For ESPFlight v1.0, the documented compatibility baseline is:
 
 - Firmware v1.0.0
 - Hardware Reference v1.0
 - Application v1.0.0
-- Protocol 2
+- ESPFlight Protocol (EFP)
 
 Build path: https://github.com/espflight/docs/blob/main/BUILD_V1.0.md
 
