@@ -9,13 +9,13 @@ The current v1.0 platform baseline is:
 - ESPFlight Firmware v1.0.0
 - ESPFlight Hardware Reference v1.0
 - ESPFlight Application v1.0.0
-- ESPFlight Protocol 2
+- ESPFlight Protocol (EFP)
 
 Security fixes may be released in later patch or minor versions when required.
 
 ## Network security note
 
-ESPFlight Protocol 2 is designed for use on a private, trusted local Wi-Fi network.
+ESPFlight Protocol (EFP) is designed for use on a private, trusted local Wi-Fi network.
 
 The v1 control and telemetry transport does **not** provide encrypted or authenticated protection against hostile clients on the same network. This is a documented limitation of the v1 baseline rather than an undisclosed security guarantee.
 
@@ -54,7 +54,9 @@ Do not continue powered flight testing if the behavior could create an uncontrol
 
 ESPFlight's open Firmware and Hardware Reference can be modified and integrated into independent systems. Security characteristics of third-party modifications, networks, hardware, products, or repackaged software are outside the control of the ESPFlight project.
 
-Only official ESPFlight Application packages distributed through ESPFlight channels should be treated as official releases.
+Only official ESPFlight Application packages distributed through ESPFlight channels should be treated as official releases. Verify the official checksum before installation. A published release page alone does not establish that its installer is available.
+
+Internet-facing account services are separate from local EFP flight communication; account or board association does not authenticate the local flight transport.
 
 Official website: https://espflight.com
 
