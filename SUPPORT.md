@@ -12,7 +12,7 @@ Use the official ESPFlight documentation first, then open an issue in the reposi
 
 ### Firmware
 
-Flight control, stabilization, sensors, motor behavior, failsafe logic, telemetry, Protocol 2, build or flashing issues:
+Flight control, stabilization, sensors, motor behavior, failsafe logic, telemetry, ESPFlight Protocol (EFP), build or flashing issues:
 
 https://github.com/espflight/firmware/issues
 
@@ -28,7 +28,7 @@ https://oshwlab.com/eng_karimizadeh/project_xfbshxkb
 
 ### ESPFlight Application
 
-Android APK, discovery, connection, telemetry, controls, configuration, UI behavior, or application release issues:
+Android APK, account access, board association, discovery, connection, telemetry, controls, configuration, UI behavior, or application release issues:
 
 https://github.com/espflight/application/issues
 
@@ -38,16 +38,18 @@ Missing, unclear, incorrect, or outdated documentation:
 
 https://github.com/espflight/docs/issues
 
+Check [official application availability](https://espflight.com/app/) before attempting installation. The release had no attached APK or checksum when checked on 29 November 2026. For voluntary financial support, use the [official Support page](https://espflight.com/support/); donations do not unlock features in the current documented model.
+
 ## Before reporting a problem
 
 Please include the exact component versions you are using.
 
-The validated ESPFlight v1.0 baseline is:
+The documented ESPFlight v1.0 compatibility baseline is:
 
 - Firmware v1.0.0
 - Hardware Reference v1.0
 - Application v1.0.0
-- Protocol 2
+- ESPFlight Protocol (EFP)
 
 Remove passwords, Wi-Fi credentials, private keys, signing material, and other secrets from screenshots, logs, or configuration snippets.
 
