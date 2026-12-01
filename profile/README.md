@@ -25,7 +25,7 @@ The documented platform compatibility baseline is:
 - **ESPFlight Application v1.0.0**
 - **ESPFlight Protocol (EFP)**
 
-The Android release page was published, but no APK or checksum was attached when checked on 29 November 2026. Check [official application availability](https://espflight.com/app/) and follow the build guide's installation and safety prerequisites.
+Obtain the signed Android APK and checksum from the [official Application release](https://github.com/espflight/application/releases/tag/v1.0.0) when both assets are available. Follow the build guide's installation and safety prerequisites.
 
 For the shortest official path from hardware to first controlled flight, see:
 
